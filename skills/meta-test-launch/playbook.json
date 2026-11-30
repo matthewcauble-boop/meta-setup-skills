@@ -1,16 +1,16 @@
 {
  "source": "learned nightly from a DTC agency's real Meta changes (account names and ids removed)",
- "data_through": "2026-11-23",
- "exported": "2026-11-23",
+ "data_through": "2026-11-30",
+ "exported": "2026-11-30",
  "launch": {
   "daily_budget_usd": 100.0,
-  "ads_per_adset_median": 6.0,
+  "ads_per_adset_median": 6,
   "ads_per_adset_range": [
    3,
    10
   ],
-  "days_between_batches_median": 27,
-  "test_adsets_observed": 22,
+  "days_between_batches_median": 23,
+  "test_adsets_observed": 23,
   "age": "18-65",
   "advantage_audience": true,
   "exclude_past_customers": true,
@@ -19,33 +19,33 @@
   "single_ads_added_to_old_adsets": 4
  },
  "delivery": {
-  "top_ad_share_of_adset_spend_median": 0.46
+  "top_ad_share_of_adset_spend_median": 0.48
  },
  "review_rules": {
   "kill_no_purchase_after_spend": 400,
   "kill_lifetime_spend_min": 400,
-  "kill_lifetime_roas_below_x_floor": 0.5,
-  "kill_7d_spend_min": 150,
+  "kill_lifetime_roas_below_x_floor": 0.6,
+  "kill_7d_spend_min": 200,
   "kill_7d_roas_below_x_floor": 0.7,
   "graduate_7d_spend_min": 100,
   "graduate_7d_roas_at_least_x_floor": 1.0,
   "graduate_share_of_adset_spend_min": 0.4,
   "first_raise_step": 2.0,
   "raise_step_median": 1.5,
-  "cut_step_median": 0.67,
-  "days_between_raises_median": 5.0,
+  "cut_step_median": 0.6,
+  "days_between_raises_median": 6.5,
   "min_days_before_roas_kill": 7
  },
  "timing": {
-  "first_decision_days_median": 27.0,
-  "first_decision_spend_median": 450,
+  "first_decision_days_median": 27,
+  "first_decision_spend_median": 451,
   "kill_spend_median": 395,
-  "graduated": 29,
-  "graduate_first_raise_spend_median": 629,
+  "graduated": 31,
+  "graduate_first_raise_spend_median": 733,
   "graduate_first_raise_days_median": 11
  },
  "rule_accuracy_holdout": {
-  "precision": 0.61,
+  "precision": 0.33,
   "recall": 0.78
  },
  "second_account": {
@@ -53,9 +53,9 @@
   "days_between_launches": 13.0,
   "ads_at_launch": 5.0,
   "start_budget": 100.0,
-  "kill_spend": 341.08,
-  "first_move_day": 16.5,
-  "up_size": 0.35,
+  "kill_spend": 347.52,
+  "first_move_day": 21.5,
+  "up_size": 0.4,
   "down_size": -0.2
  }
 }
